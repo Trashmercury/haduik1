@@ -1,0 +1,4 @@
+.btn:hover, .btn:focus {
+  background: #222;
+  transform: scale(1.06) translateY(-4px);
+}
